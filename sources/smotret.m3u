@@ -8,7 +8,7 @@ okru:2904875671059
 #EXTINF:-1 group-title="Детские" tvg-logo="https://smotret.tv/images/sovetskie-multfilmy.webp",Советские мультфильмы
 okru:17068812803590
 #EXTINF:-1 group-title="Детские" tvg-logo="https://smotret.tv/images/klyuchayka.webp",Ключайка
-https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=pURgbiMBYlwsNrzafZA8Zw&e=2096370745&scheme=https
+https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=E1rBtjHamusVpILZ0Jjnkw&e=2096417136&scheme=https
 #EXTINF:-1 group-title="Детские" tvg-logo="https://smotret.tv/images/detskoe-kino-international.webp",Детское кино International
 https://kino-1.catcast.tv/content/40426/index.m3u8
 #EXTINF:-1 group-title="Детские" tvg-logo="https://smotret.tv/images/tom-i-dzherri.webp",Том и Джерри
@@ -61,6 +61,8 @@ okru:230273326594
 okru:1488951909894
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://smotret.tv/images/tmf-rus.webp",TMF RUS
 okru:6195706404393
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://smotret.tv/images/mtv-russia.webp",MTV Russia
+https://autopilot.catcast.tv/mobile.m3u8?channel_id=45105&token=b982d67cf4cf91f0312b46c80efb7032&server=v2.catcast.tv
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://smotret.tv/images/song-tv.webp",SONGTV
 https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://smotret.tv/images/r-music.webp",R-Music
@@ -154,7 +156,7 @@ https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://smotret.tv/images/kuray.webp",Курай
 https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://smotret.tv/images/zhar-ptica.webp",Жар Птица
-https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=7xkZ2q3rwwy0G2vXvFfRHA&e=2096370751&scheme=https
+https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=wXLOma5wkolnXdNt32u4Yg&e=2096417140&scheme=https
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://smotret.tv/images/qmusic.webp",QMusic
 https://live-video.dpgmedia.net/e087512ad0c32643/out/v1/82d59bbe343b4d0896f829c59da82dc0/index.m3u8
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://smotret.tv/images/bridge-tv.webp",Bridge TV
@@ -222,9 +224,9 @@ https://bozztv.com/dvrfl05/gin-1muscom/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://smotret.tv/images/mixm-tv.webp",MIXM TV
 okru:1077196103291
 #EXTINF:-1 group-title="Спортивные" tvg-logo="https://smotret.tv/images/volleyball.webp",Телеканал Волейбол
-https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=YaF7PSHjrhKMVk2u76v1Ag&e=2096370753&scheme=https
+https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=3RneGbihjYRAahoIR0FIYQ&e=2096417142&scheme=https
 #EXTINF:-1 group-title="Спортивные" tvg-logo="https://smotret.tv/images/start-tv.webp",Старт ТВ
-https://hls.peers.tv/streaming/start/16/tvrecw/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3OTY0NTcxNTMsImlhdCI6MTc5NjM3MDc1MywiY2lkIjo4MSwidWlkIjoxMDkzNTU1OTU2LCJyZWciOmZhbHNlLCJpcCI6MjU0OTMyMjIxOH0.j4RSHcc5ahDVK2-czY_RcZkuxC_Xpnn_QO_DPq2kuXs
+https://hls.peers.tv/streaming/start/16/tvrecw/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3OTY1MDM1NDIsImlhdCI6MTc5NjQxNzE0MiwiY2lkIjo4MSwidWlkIjoxMDkzNjE3MDQzLCJyZWciOmZhbHNlLCJpcCI6MjU0OTMyMjIxOH0.qjV_ASU8sU0M6HFYceqsN5xxzmPNtdgIB7Hzpb2LGnA
 #EXTINF:-1 group-title="Спортивные" tvg-logo="https://smotret.tv/images/futbol-tv.webp",Futbol TV
 https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 group-title="Спортивные" tvg-logo="https://smotret.tv/images/konnyj-mir.webp",Конный Мир
@@ -316,7 +318,7 @@ https://balancer.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/1080.m3u8
 #EXTINF:-1 group-title="Информационные" tvg-logo="https://smotret.tv/images/tass.webp",ТАСС
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/playlist.m3u8
 #EXTINF:-1 group-title="Информационные" tvg-logo="https://smotret.tv/images/tsargrad-tv.webp",Царьград ТВ
-https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=sg-5d8_K0_lBeVRpGNzCZA&e=2096370757&scheme=https
+https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=dJfF_9ZmZhEdkx-p9NCxtQ&e=2096417145&scheme=https
 #EXTINF:-1 group-title="Информационные" tvg-logo="https://smotret.tv/images/osn-tv.webp",ОСН ТВ
 https://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:-1 group-title="Информационные" tvg-logo="https://smotret.tv/images/duma-tv.webp",Дума ТВ
@@ -370,83 +372,95 @@ okru:17975870955235
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinozal-4.webp",Кинозал 4
 okru:16745902710499
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinohit.webp",Кинохит
-https://vsd249.okcdn.ru/hls/22070354709219.m3u8/sig/dwdGV7-X5-0/expires/1796457161284/srcIp/10.217.45.7/urls/178.237.23.44/clientType/36/srcAg/UNKNOWN/mid/18022532270051/video.m3u8?p
+https://vsd242.okcdn.ru/hls/22097780804323.m3u8/sig/SOQ15A6uqFU/expires/1796503547899/srcIp/10.217.45.9/urls/178.237.23.113/clientType/36/srcAg/UNKNOWN/mid/18038646786019/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinohit.webp",Кинохит
-https://vsd249.okcdn.ru/hls/22070354709219_offset_p.m3u8/sig/dwdGV7-X5-0/expires/1796457161284/srcIp/10.217.45.7/urls/178.237.23.44/clientType/36/srcAg/UNKNOWN/mid/18022532270051/video.m3u8?p
+https://vsd242.okcdn.ru/hls/22097780804323_offset_p.m3u8/sig/SOQ15A6uqFU/expires/1796503547899/srcIp/10.217.45.9/urls/178.237.23.113/clientType/36/srcAg/UNKNOWN/mid/18038646786019/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinohit.webp",Кинохит
-https://vsd249.okcdn.ru/cmaf/22070354709219/sig/dwdGV7-X5-0/expires/1796457161284/srcIp/10.217.45.7/urls/178.237.23.44/clientType/36/srcAg/UNKNOWN/mid/18022532270051/get/hls_18022532270051.2IvUfsW6fJc.m3u8
+https://vsd242.okcdn.ru/cmaf/22097780804323/sig/SOQ15A6uqFU/expires/1796503547899/srcIp/10.217.45.9/urls/178.237.23.113/clientType/36/srcAg/UNKNOWN/mid/18038646786019/get/hls_18038646786019.Lc4XkEynICI.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinohit.webp",Кинохит
-https://vsd121.okcdn.ru/hls/22070354709219.m3u8/sig/lqH3xUkXcok/expires/1796457161283/srcIp/127.0.0.1/urls/178.237.23.44/clientType/36/srcAg/UNKNOWN/mid/18022532270051/video.m3u8?p
+https://vsd236.okcdn.ru/hls/22097780804323.m3u8/sig/--BRnA7COAI/expires/1796503547898/srcIp/127.0.0.1/urls/178.237.23.113/clientType/36/srcAg/UNKNOWN/mid/18038646786019/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinohit.webp",Кинохит
-https://vsd121.okcdn.ru/hls/22070354709219_offset_p.m3u8/sig/lqH3xUkXcok/expires/1796457161283/srcIp/127.0.0.1/urls/178.237.23.44/clientType/36/srcAg/UNKNOWN/mid/18022532270051/video.m3u8?p
+https://vsd236.okcdn.ru/hls/22097780804323_offset_p.m3u8/sig/--BRnA7COAI/expires/1796503547898/srcIp/127.0.0.1/urls/178.237.23.113/clientType/36/srcAg/UNKNOWN/mid/18038646786019/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinohit.webp",Кинохит
-https://vsd121.okcdn.ru/cmaf/22070354709219/sig/lqH3xUkXcok/expires/1796457161283/srcIp/127.0.0.1/urls/178.237.23.44/clientType/36/srcAg/UNKNOWN/mid/18022532270051/get/hls_18022532270051.2IvUfsW6fJc.m3u8
+https://vsd236.okcdn.ru/cmaf/22097780804323/sig/--BRnA7COAI/expires/1796503547898/srcIp/127.0.0.1/urls/178.237.23.113/clientType/36/srcAg/UNKNOWN/mid/18038646786019/get/hls_18038646786019.Lc4XkEynICI.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kino-dzhem.webp",Кино Джем
-https://vsd79.okcdn.ru/hls/21826572389091.m3u8/sig/l_tYXsszj9A/expires/1796457161242/srcIp/10.218.83.202/urls/178.237.23.115/clientType/36/srcAg/UNKNOWN/mid/17871545976803/video.m3u8?p
+https://vsd247.okcdn.ru/hls/21826572389091.m3u8/sig/GROpeI6ljlA/expires/1796503547801/srcIp/10.217.45.4/urls/95.163.35.52/clientType/36/srcAg/UNKNOWN/mid/17871545976803/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kino-dzhem.webp",Кино Джем
-https://vsd79.okcdn.ru/hls/21826572389091_offset_p.m3u8/sig/l_tYXsszj9A/expires/1796457161242/srcIp/10.218.83.202/urls/178.237.23.115/clientType/36/srcAg/UNKNOWN/mid/17871545976803/video.m3u8?p
+https://vsd247.okcdn.ru/hls/21826572389091_offset_p.m3u8/sig/GROpeI6ljlA/expires/1796503547801/srcIp/10.217.45.4/urls/95.163.35.52/clientType/36/srcAg/UNKNOWN/mid/17871545976803/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kino-dzhem.webp",Кино Джем
-https://vsd79.okcdn.ru/cmaf/21826572389091/sig/l_tYXsszj9A/expires/1796457161242/srcIp/10.218.83.202/urls/178.237.23.115/clientType/36/srcAg/UNKNOWN/mid/17871545976803/get/hls_17871545976803.3ppgLmcDhzU.m3u8
+https://vsd247.okcdn.ru/cmaf/21826572389091/sig/GROpeI6ljlA/expires/1796503547801/srcIp/10.217.45.4/urls/95.163.35.52/clientType/36/srcAg/UNKNOWN/mid/17871545976803/get/hls_17871545976803.3ppgLmcDhzU.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kino-dzhem.webp",Кино Джем
-https://vsd106.okcdn.ru/hls/21826572389091.m3u8/sig/oJ8jzuvO7I4/expires/1796457161242/srcIp/127.0.0.1/urls/95.163.35.52/clientType/36/srcAg/UNKNOWN/mid/17871545976803/video.m3u8?p
+https://vsd106.okcdn.ru/hls/21826572389091.m3u8/sig/RmKqHDWlG74/expires/1796503547801/srcIp/127.0.0.1/urls/95.163.35.52/clientType/36/srcAg/UNKNOWN/mid/17871545976803/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kino-dzhem.webp",Кино Джем
-https://vsd106.okcdn.ru/hls/21826572389091_offset_p.m3u8/sig/oJ8jzuvO7I4/expires/1796457161242/srcIp/127.0.0.1/urls/95.163.35.52/clientType/36/srcAg/UNKNOWN/mid/17871545976803/video.m3u8?p
+https://vsd106.okcdn.ru/hls/21826572389091_offset_p.m3u8/sig/RmKqHDWlG74/expires/1796503547801/srcIp/127.0.0.1/urls/95.163.35.52/clientType/36/srcAg/UNKNOWN/mid/17871545976803/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kino-dzhem.webp",Кино Джем
-https://vsd106.okcdn.ru/cmaf/21826572389091/sig/oJ8jzuvO7I4/expires/1796457161242/srcIp/127.0.0.1/urls/95.163.35.52/clientType/36/srcAg/UNKNOWN/mid/17871545976803/get/hls_17871545976803.3ppgLmcDhzU.m3u8
+https://vsd106.okcdn.ru/cmaf/21826572389091/sig/RmKqHDWlG74/expires/1796503547801/srcIp/127.0.0.1/urls/95.163.35.52/clientType/36/srcAg/UNKNOWN/mid/17871545976803/get/hls_17871545976803.3ppgLmcDhzU.m3u8
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinosbornik.webp",Киносборник
+https://vsd206.okcdn.ru/hls/19215851195060.m3u8/sig/7lOiet-t0zQ/expires/1796503547900/srcIp/10.217.45.13/urls/185.180.203.58/clientType/36/srcAg/UNKNOWN/mid/16786448664500/video.m3u8?p
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinosbornik.webp",Киносборник
+https://vsd206.okcdn.ru/hls/19215851195060_offset_p.m3u8/sig/7lOiet-t0zQ/expires/1796503547900/srcIp/10.217.45.13/urls/185.180.203.58/clientType/36/srcAg/UNKNOWN/mid/16786448664500/video.m3u8?p
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinosbornik.webp",Киносборник
+https://vsd206.okcdn.ru/cmaf/19215851195060/sig/7lOiet-t0zQ/expires/1796503547900/srcIp/10.217.45.13/urls/185.180.203.58/clientType/36/srcAg/UNKNOWN/mid/16786448664500/get/hls_16786448664500.WYqsS5Cl1XU.m3u8
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinosbornik.webp",Киносборник
+https://vsd92.okcdn.ru/hls/19215851195060.m3u8/sig/6Ty74awQsgc/expires/1796503547900/srcIp/127.0.0.1/urls/178.237.23.88/clientType/36/srcAg/UNKNOWN/mid/16786448664500/video.m3u8?p
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinosbornik.webp",Киносборник
+https://vsd92.okcdn.ru/hls/19215851195060_offset_p.m3u8/sig/6Ty74awQsgc/expires/1796503547900/srcIp/127.0.0.1/urls/178.237.23.88/clientType/36/srcAg/UNKNOWN/mid/16786448664500/video.m3u8?p
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinosbornik.webp",Киносборник
+https://vsd92.okcdn.ru/cmaf/19215851195060/sig/6Ty74awQsgc/expires/1796503547900/srcIp/127.0.0.1/urls/178.237.23.88/clientType/36/srcAg/UNKNOWN/mid/16786448664500/get/hls_16786448664500.WYqsS5Cl1XU.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinodrom.webp",Кинодром
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=3391
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinomaniya.webp",Киномания
-https://vsd103.okcdn.ru/hls/20152543349387.m3u8/sig/Q0fc8TjZnuw/expires/1796457161441/srcIp/10.217.45.5/urls/185.226.55.74/clientType/36/srcAg/UNKNOWN/mid/17057957955467/video.m3u8?p
+https://vsd103.okcdn.ru/hls/20152543349387.m3u8/sig/u_VxvwyaIuE/expires/1796503554596/srcIp/10.217.45.8/urls/185.226.55.74/clientType/36/srcAg/UNKNOWN/mid/17057957955467/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinomaniya.webp",Киномания
-https://vsd103.okcdn.ru/hls/20152543349387_offset_p.m3u8/sig/Q0fc8TjZnuw/expires/1796457161441/srcIp/10.217.45.5/urls/185.226.55.74/clientType/36/srcAg/UNKNOWN/mid/17057957955467/video.m3u8?p
+https://vsd103.okcdn.ru/hls/20152543349387_offset_p.m3u8/sig/u_VxvwyaIuE/expires/1796503554596/srcIp/10.217.45.8/urls/185.226.55.74/clientType/36/srcAg/UNKNOWN/mid/17057957955467/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinomaniya.webp",Киномания
-https://vsd103.okcdn.ru/cmaf/20152543349387/sig/Q0fc8TjZnuw/expires/1796457161441/srcIp/10.217.45.5/urls/185.226.55.74/clientType/36/srcAg/UNKNOWN/mid/17057957955467/get/hls_17057957955467.6d38Ad3M5Lk.m3u8
+https://vsd103.okcdn.ru/cmaf/20152543349387/sig/u_VxvwyaIuE/expires/1796503554596/srcIp/10.217.45.8/urls/185.226.55.74/clientType/36/srcAg/UNKNOWN/mid/17057957955467/get/hls_17057957955467.6d38Ad3M5Lk.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinomaniya.webp",Киномания
-https://vsd246.okcdn.ru/hls/20152543349387.m3u8/sig/usmUbS_qHOM/expires/1796457161440/srcIp/127.0.0.1/urls/178.237.23.112/clientType/36/srcAg/UNKNOWN/mid/17057957955467/video.m3u8?p
+https://vsd128.okcdn.ru/hls/20152543349387.m3u8/sig/mMMDUdjzYR0/expires/1796503554597/srcIp/127.0.0.1/urls/185.226.55.74/clientType/36/srcAg/UNKNOWN/mid/17057957955467/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinomaniya.webp",Киномания
-https://vsd246.okcdn.ru/hls/20152543349387_offset_p.m3u8/sig/usmUbS_qHOM/expires/1796457161440/srcIp/127.0.0.1/urls/178.237.23.112/clientType/36/srcAg/UNKNOWN/mid/17057957955467/video.m3u8?p
+https://vsd128.okcdn.ru/hls/20152543349387_offset_p.m3u8/sig/mMMDUdjzYR0/expires/1796503554597/srcIp/127.0.0.1/urls/185.226.55.74/clientType/36/srcAg/UNKNOWN/mid/17057957955467/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinomaniya.webp",Киномания
-https://vsd246.okcdn.ru/cmaf/20152543349387/sig/usmUbS_qHOM/expires/1796457161440/srcIp/127.0.0.1/urls/178.237.23.112/clientType/36/srcAg/UNKNOWN/mid/17057957955467/get/hls_17057957955467.6d38Ad3M5Lk.m3u8
+https://vsd128.okcdn.ru/cmaf/20152543349387/sig/mMMDUdjzYR0/expires/1796503554597/srcIp/127.0.0.1/urls/185.226.55.74/clientType/36/srcAg/UNKNOWN/mid/17057957955467/get/hls_17057957955467.6d38Ad3M5Lk.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/mix-films.webp",MIX FILMS
 okru:10604314500788
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinomix.webp",Kinomix
-https://vsd119.okcdn.ru/hls/21905930848995.m3u8/sig/9ndJGYM7oqg/expires/1796457160455/srcIp/10.217.45.6/urls/178.237.23.62/clientType/36/srcAg/UNKNOWN/mid/17921647593443/video.m3u8?p
+https://vsd131.okcdn.ru/hls/21905930848995.m3u8/sig/g925UscanZs/expires/1796503547984/srcIp/10.218.83.207/urls/176.112.172.71/clientType/36/srcAg/UNKNOWN/mid/17921647593443/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinomix.webp",Kinomix
-https://vsd119.okcdn.ru/hls/21905930848995_offset_p.m3u8/sig/9ndJGYM7oqg/expires/1796457160455/srcIp/10.217.45.6/urls/178.237.23.62/clientType/36/srcAg/UNKNOWN/mid/17921647593443/video.m3u8?p
+https://vsd131.okcdn.ru/hls/21905930848995_offset_p.m3u8/sig/g925UscanZs/expires/1796503547984/srcIp/10.218.83.207/urls/176.112.172.71/clientType/36/srcAg/UNKNOWN/mid/17921647593443/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinomix.webp",Kinomix
-https://vsd119.okcdn.ru/cmaf/21905930848995/sig/9ndJGYM7oqg/expires/1796457160455/srcIp/10.217.45.6/urls/178.237.23.62/clientType/36/srcAg/UNKNOWN/mid/17921647593443/get/hls_17921647593443.eff_jMcuAB4.m3u8
+https://vsd131.okcdn.ru/cmaf/21905930848995/sig/g925UscanZs/expires/1796503547984/srcIp/10.218.83.207/urls/176.112.172.71/clientType/36/srcAg/UNKNOWN/mid/17921647593443/get/hls_17921647593443.eff_jMcuAB4.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinomix.webp",Kinomix
-https://vsd119.okcdn.ru/hls/21905930848995.m3u8/sig/xJfj-HPBcE0/expires/1796457160455/srcIp/127.0.0.1/urls/178.237.23.62/clientType/36/srcAg/UNKNOWN/mid/17921647593443/video.m3u8?p
+https://vsd131.okcdn.ru/hls/21905930848995.m3u8/sig/Bymv9zy7hwA/expires/1796503547985/srcIp/127.0.0.1/urls/176.112.172.71/clientType/36/srcAg/UNKNOWN/mid/17921647593443/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinomix.webp",Kinomix
-https://vsd119.okcdn.ru/hls/21905930848995_offset_p.m3u8/sig/xJfj-HPBcE0/expires/1796457160455/srcIp/127.0.0.1/urls/178.237.23.62/clientType/36/srcAg/UNKNOWN/mid/17921647593443/video.m3u8?p
+https://vsd131.okcdn.ru/hls/21905930848995_offset_p.m3u8/sig/Bymv9zy7hwA/expires/1796503547985/srcIp/127.0.0.1/urls/176.112.172.71/clientType/36/srcAg/UNKNOWN/mid/17921647593443/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kinomix.webp",Kinomix
-https://vsd119.okcdn.ru/cmaf/21905930848995/sig/xJfj-HPBcE0/expires/1796457160455/srcIp/127.0.0.1/urls/178.237.23.62/clientType/36/srcAg/UNKNOWN/mid/17921647593443/get/hls_17921647593443.eff_jMcuAB4.m3u8
+https://vsd131.okcdn.ru/cmaf/21905930848995/sig/Bymv9zy7hwA/expires/1796503547985/srcIp/127.0.0.1/urls/176.112.172.71/clientType/36/srcAg/UNKNOWN/mid/17921647593443/get/hls_17921647593443.eff_jMcuAB4.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/koshmar-hd.webp",Кошмар HD
 okru:17608828263942
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/horror-hd.webp",Horror HD
-https://vsd243.okcdn.ru/hls/21292492720827.m3u8/sig/TUrOThBtOj0/expires/1796457161633/srcIp/10.217.45.3/urls/176.112.172.74/clientType/36/srcAg/UNKNOWN/mid/17488517154747/video.m3u8?p
+https://vsd176.okcdn.ru/hls/21318105696955.m3u8/sig/WJ1G3Gnu9UY/expires/1796503547977/srcIp/10.218.83.206/urls/176.112.172.105/clientType/36/srcAg/UNKNOWN/mid/17504262244283/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/horror-hd.webp",Horror HD
-https://vsd243.okcdn.ru/hls/21292492720827_offset_p.m3u8/sig/TUrOThBtOj0/expires/1796457161633/srcIp/10.217.45.3/urls/176.112.172.74/clientType/36/srcAg/UNKNOWN/mid/17488517154747/video.m3u8?p
+https://vsd176.okcdn.ru/hls/21318105696955_offset_p.m3u8/sig/WJ1G3Gnu9UY/expires/1796503547977/srcIp/10.218.83.206/urls/176.112.172.105/clientType/36/srcAg/UNKNOWN/mid/17504262244283/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/horror-hd.webp",Horror HD
-https://vsd243.okcdn.ru/cmaf/21292492720827/sig/TUrOThBtOj0/expires/1796457161633/srcIp/10.217.45.3/urls/176.112.172.74/clientType/36/srcAg/UNKNOWN/mid/17488517154747/get/hls_17488517154747.DOoWvwMMmTY.m3u8
+https://vsd176.okcdn.ru/cmaf/21318105696955/sig/WJ1G3Gnu9UY/expires/1796503547977/srcIp/10.218.83.206/urls/176.112.172.105/clientType/36/srcAg/UNKNOWN/mid/17504262244283/get/hls_17504262244283.xTa8PmortuE.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/horror-hd.webp",Horror HD
-https://vsd122.okcdn.ru/hls/21292492720827.m3u8/sig/vm9nLJCoToA/expires/1796457161634/srcIp/127.0.0.1/urls/185.226.55.71/clientType/36/srcAg/UNKNOWN/mid/17488517154747/video.m3u8?p
+https://vsd160.okcdn.ru/hls/21318105696955.m3u8/sig/wu1qA3C5bM4/expires/1796503547977/srcIp/127.0.0.1/urls/178.237.23.48/clientType/36/srcAg/UNKNOWN/mid/17504262244283/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/horror-hd.webp",Horror HD
-https://vsd122.okcdn.ru/hls/21292492720827_offset_p.m3u8/sig/vm9nLJCoToA/expires/1796457161634/srcIp/127.0.0.1/urls/185.226.55.71/clientType/36/srcAg/UNKNOWN/mid/17488517154747/video.m3u8?p
+https://vsd160.okcdn.ru/hls/21318105696955_offset_p.m3u8/sig/wu1qA3C5bM4/expires/1796503547977/srcIp/127.0.0.1/urls/178.237.23.48/clientType/36/srcAg/UNKNOWN/mid/17504262244283/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/horror-hd.webp",Horror HD
-https://vsd122.okcdn.ru/cmaf/21292492720827/sig/vm9nLJCoToA/expires/1796457161634/srcIp/127.0.0.1/urls/185.226.55.71/clientType/36/srcAg/UNKNOWN/mid/17488517154747/get/hls_17488517154747.DOoWvwMMmTY.m3u8
+https://vsd160.okcdn.ru/cmaf/21318105696955/sig/wu1qA3C5bM4/expires/1796503547977/srcIp/127.0.0.1/urls/178.237.23.48/clientType/36/srcAg/UNKNOWN/mid/17504262244283/get/hls_17504262244283.xTa8PmortuE.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/uzhas-tv.webp",Ужас ТВ
-https://vsd200.okcdn.ru/hls/20292630678218.m3u8/sig/Q2FWsj7NIec/expires/1796457160775/srcIp/10.218.83.41/urls/178.237.29.199/clientType/36/srcAg/UNKNOWN/mid/17260313003978/video.m3u8?p
+https://vsd268.okcdn.ru/hls/20292630678218.m3u8/sig/6SrlrScfCNU/expires/1796503548245/srcIp/10.217.45.6/urls/185.180.203.118/clientType/36/srcAg/UNKNOWN/mid/17260313003978/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/uzhas-tv.webp",Ужас ТВ
-https://vsd200.okcdn.ru/hls/20292630678218_offset_p.m3u8/sig/Q2FWsj7NIec/expires/1796457160775/srcIp/10.218.83.41/urls/178.237.29.199/clientType/36/srcAg/UNKNOWN/mid/17260313003978/video.m3u8?p
+https://vsd268.okcdn.ru/hls/20292630678218_offset_p.m3u8/sig/6SrlrScfCNU/expires/1796503548245/srcIp/10.217.45.6/urls/185.180.203.118/clientType/36/srcAg/UNKNOWN/mid/17260313003978/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/uzhas-tv.webp",Ужас ТВ
-https://vsd200.okcdn.ru/cmaf/20292630678218/sig/Q2FWsj7NIec/expires/1796457160775/srcIp/10.218.83.41/urls/178.237.29.199/clientType/36/srcAg/UNKNOWN/mid/17260313003978/get/hls_17260313003978._w1hr--TDeI.m3u8
+https://vsd268.okcdn.ru/cmaf/20292630678218/sig/6SrlrScfCNU/expires/1796503548245/srcIp/10.217.45.6/urls/185.180.203.118/clientType/36/srcAg/UNKNOWN/mid/17260313003978/get/hls_17260313003978._w1hr--TDeI.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/uzhas-tv.webp",Ужас ТВ
-https://vsd284.okcdn.ru/hls/20292630678218.m3u8/sig/ku8Yajbjjyo/expires/1796457160774/srcIp/127.0.0.1/urls/185.180.203.118/clientType/36/srcAg/UNKNOWN/mid/17260313003978/video.m3u8?p
+https://vsd284.okcdn.ru/hls/20292630678218.m3u8/sig/-4hUIAdcfVw/expires/1796503548246/srcIp/127.0.0.1/urls/178.237.29.199/clientType/36/srcAg/UNKNOWN/mid/17260313003978/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/uzhas-tv.webp",Ужас ТВ
-https://vsd284.okcdn.ru/hls/20292630678218_offset_p.m3u8/sig/ku8Yajbjjyo/expires/1796457160774/srcIp/127.0.0.1/urls/185.180.203.118/clientType/36/srcAg/UNKNOWN/mid/17260313003978/video.m3u8?p
+https://vsd284.okcdn.ru/hls/20292630678218_offset_p.m3u8/sig/-4hUIAdcfVw/expires/1796503548246/srcIp/127.0.0.1/urls/178.237.29.199/clientType/36/srcAg/UNKNOWN/mid/17260313003978/video.m3u8?p
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/uzhas-tv.webp",Ужас ТВ
-https://vsd284.okcdn.ru/cmaf/20292630678218/sig/ku8Yajbjjyo/expires/1796457160774/srcIp/127.0.0.1/urls/185.180.203.118/clientType/36/srcAg/UNKNOWN/mid/17260313003978/get/hls_17260313003978._w1hr--TDeI.m3u8
+https://vsd284.okcdn.ru/cmaf/20292630678218/sig/-4hUIAdcfVw/expires/1796503548246/srcIp/127.0.0.1/urls/178.237.29.199/clientType/36/srcAg/UNKNOWN/mid/17260313003978/get/hls_17260313003978._w1hr--TDeI.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/scream.webp",Scream
 okru:16747015839459
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/pobeda.webp",Победа
@@ -458,11 +472,11 @@ okru:14019744177775
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/tv-bum.webp",ТВ Бум
 https://autopilot.catcast.tv/mobile.m3u8?channel_id=49692&token=acfdb438d81b82c2286bb4bb7d5f37c3
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/star-media.webp",STAR MEDIA
-https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=wEXltpIGEIbcmQEk7HzhIw&e=2096370768&scheme=https
+https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=OGvJ0mjifF438uJbLZK5lQ&e=2096417151&scheme=https
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/str-tv.webp",STR TV
 okru:14572047113839
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/tv-xxi.webp",TV XXI
-https://msk2.peers.tv/streaming/tv21/16/tvrecw/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3OTY0NTcxNzIsImlhdCI6MTc5NjM3MDc3MiwiY2lkIjo4MSwidWlkIjoxMDkzNTU1OTczLCJyZWciOmZhbHNlLCJpcCI6MjU0OTMyMjIxOH0.92vfub-rl67U9A-QtOZafBEJ-Gb96R1OMTA1GWMNQco
+https://msk2.peers.tv/streaming/tv21/16/tvrecw/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3OTY1MDM1NTIsImlhdCI6MTc5NjQxNzE1MiwiY2lkIjo4MSwidWlkIjoxMDkzNjE3MDU3LCJyZWciOmZhbHNlLCJpcCI6MjU0OTMyMjIxOH0.HG8hTNIT_gSt-njdJtt1F8YV8yXEhqsB31qYEAogfZU
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/mister-bin.webp",Мистер Бин
 https://fl1003.bozztv.com/ushba45/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/gorodok.webp",Городок
@@ -488,15 +502,13 @@ https://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kino-1-international.webp",Кино 1 International
 https://v2.catcast.tv/content/38720/index.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/starye-filmy.webp",Старые фильмы
-https://hls.peers.tv/streaming/kino24/126/vh1w/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3OTY0NTcxNzgsImlhdCI6MTc5NjM3MDc3OCwiY2lkIjo4MSwidWlkIjoxMDkzNTU1OTc5LCJyZWciOmZhbHNlLCJpcCI6MjU0OTMyMjIxOH0.DZX8rpzNG_nYrWWjnuFNfs9cLsajJBwvW8CnCGwkF7o
+https://hls.peers.tv/streaming/kino24/126/vh1w/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3OTY1MDM1NTMsImlhdCI6MTc5NjQxNzE1MywiY2lkIjo4MSwidWlkIjoxMDkzNjE3MDYxLCJyZWciOmZhbHNlLCJpcCI6MjU0OTMyMjIxOH0.ol3x3zT4MbOrnP0rwepayvWnhipWxph-Qtw4RjDjOXw
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/pro100tv.webp",Pro100TV
 okru:12715185872555
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/vhs.webp",VHS
 https://autopilot.catcast.tv/mobile.m3u8?channel_id=40675&token=a4945396a361cd937bdede5d7fce4437
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/videokasseta.webp",Видеокассета
 okru:9998886575697
-#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/dialogi-o-rybalke.webp",Диалоги о рыбалке
-https://msk2.peers.tv/streaming/dialogi_o_rybalke/16/vh1w/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3OTY0NTcxODAsImlhdCI6MTc5NjM3MDc4MCwiY2lkIjo4MSwidWlkIjoxMDkzNTU1OTgyLCJyZWciOmZhbHNlLCJpcCI6MjU0OTMyMjIxOH0.WAIVIxrWcJCk20WUygPXHuDcQZwwBAYRBmxkUtPUGkk
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/ohotnik-i-rybolov.webp",Охотник и Рыболов
 okru:404041965268
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/zagorodnyj.webp",Загородный
@@ -541,8 +553,6 @@ https://tochkatv-live.cdnvideo.ru/tochkatv2/tochkatv-sd.stream/playlist.m3u8
 https://v4.proofix.ru/7tv-live/index.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/filmy-katastrofy.webp",Фильмы-Катастрофы
 okru:10022103424630
-#EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/v-mire-zhivotnyh.webp",В мире животных
-okru:17715440459491
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/znanie-tv.webp",Знание.ТВ
 okru:7992906555024
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/rt-doc.webp",RT Doc
@@ -552,7 +562,7 @@ https://rumble.com/live-hls/6rm0ff/playlist.m3u8?
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/univer-tv.webp",UNIVER TV
 https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/plyus-minus-16.webp",Плюс минус 16
-https://bl.rutube.ru/livestream/99d4597cea881a27cf7dd6e65a74dade/index.m3u8?s=ehCZ6tWor0X7YdIVGbU98g&e=2096370799&scheme=https
+https://bl.rutube.ru/livestream/99d4597cea881a27cf7dd6e65a74dade/index.m3u8?s=eVabzNkOV6bYVWbQNhzkAw&e=2096417160&scheme=https
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/baykal-univer.webp",Байкал Универ ТВ
 https://stream01.bgu.ru/1/1/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/yuurgu-tv.webp",ЮУрГУ-ТВ
@@ -561,8 +571,6 @@ https://tvrlive.susu.ru/1800k/playlist.m3u8
 okru:3516701089374
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/ratnik.webp",Ратник
 https://live-ratnik.cdnvideo.ru/ratnik/ratnik2.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/russkiy-mir.webp",Русский мир
-https://autopilot.catcast.tv/mobile.m3u8?channel_id=42204&token=9ae5b1c19fa8a2cda5584df2e99ee47c
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/lada.webp",ЛАДА
 https://live.kinescopecdn.net/on-air/ba0fa61f-647c-4ee0-9992-89f6744efa86/015f7d68-1ee7-442f-9197-9c7e3b1a0bf3/master.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/huzur-tv.webp",Хузур ТВ
@@ -576,7 +584,7 @@ https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/nano.webp",Нано
 https://s1.tv-nano.com/Nano_rec/index.fmp4.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/russian-travel-guide-hd.webp",Russian Travel Guide HD
-https://msk2.peers.tv/streaming/rustravel/16/copy/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3OTY0NTcyMDEsImlhdCI6MTc5NjM3MDgwMSwiY2lkIjo4MSwidWlkIjoxMDkzNTU1OTk1LCJyZWciOmZhbHNlLCJpcCI6MjU0OTMyMjIxOH0.EBlvaQaEHZ2kXy4nXqA1blUZ_AmswY0Uo9Xu23-fJxE
+https://msk2.peers.tv/streaming/rustravel/16/copy/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3OTY1MDM1NjEsImlhdCI6MTc5NjQxNzE2MSwiY2lkIjo4MSwidWlkIjoxMDkzNjE3MDcyLCJyZWciOmZhbHNlLCJpcCI6MjU0OTMyMjIxOH0.wVEU0K7EjUpHPuCxP8c7PEXvPcwe9o18lod0YC832zE
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/pro-biznes.webp",Про Бизнес
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/atameken-business.webp",Atameken Business
@@ -611,8 +619,10 @@ https://live-minidey.cdnvideo.ru/minidey/minidey.sdp/playlist.m3u8
 okru:380791823951
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/dayving-tv.webp",Дайвинг TV
 okru:665237593752
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/v-mire-zhivotnyh.webp",В мире животных
+okru:17715440459491
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://smotret.tv/images/zhivi-aktivno.webp",Живи Активно
-https://msk2.peers.tv/streaming/zhivi_aktivno_hd/16/tvrecw/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3OTY0NTcyMDIsImlhdCI6MTc5NjM3MDgwMiwiY2lkIjo4MSwidWlkIjoxMDkzNTU1OTk4LCJyZWciOmZhbHNlLCJpcCI6MjU0OTMyMjIxOH0.y70rsU7oqppE6EFyA4yBKF2p3yPLzDO1Ow3OZjzs1S8
+https://msk2.peers.tv/streaming/zhivi_aktivno_hd/16/tvrecw/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3OTY1MDM1NjIsImlhdCI6MTc5NjQxNzE2MiwiY2lkIjo4MSwidWlkIjoxMDkzNjE3MDc1LCJyZWciOmZhbHNlLCJpcCI6MjU0OTMyMjIxOH0.stFFGsv9tvVWJeptQUB_GUZ57k6L20ZRJI7EnNevNfI
 #EXTINF:-1 group-title="Христианские" tvg-logo="https://smotret.tv/images/spas.webp",Спас ТВ
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:-1 group-title="Христианские" tvg-logo="https://smotret.tv/images/spas.webp",Спас ТВ
@@ -656,7 +666,7 @@ https://vod.tv7.fi/tv7-ru/_definst_/smil:tv7-ru.smil/playlist.m3u8
 #EXTINF:-1 group-title="Релакс" tvg-logo="https://smotret.tv/images/sochi-live.webp",Sochi Live
 https://serv30.vintera.tv/sochilive_site/sochi_stream/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/rossiya1.webp",Россия 1
-https://bl.rutube.ru/livestream/2742a3c42be661ea732705f80adb7bdd/index.m3u8?s=IcipS3EqUbmavDhr8wcePA&e=2096370804&scheme=https
+https://bl.rutube.ru/livestream/2742a3c42be661ea732705f80adb7bdd/index.m3u8?s=TpVIhdDu9sm3eLiILTHXqQ&e=2096417163&scheme=https
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/tnt.webp",ТНТ
 okru:9344376708726
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/tnt4.webp",ТНТ4
@@ -674,7 +684,7 @@ okru:2961812233904
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/tvoe-tv-yumor.webp",Твоё ТВ Юмор
 okru:9349912796790
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/ctv.webp",Центральное телевидение (ЦТВ)
-https://bl.rutube.ru/livestream/d751dcb6c61658ec76461bc166d6e529/index.m3u8?s=uWGoaCd3DrzKaMUKHykSVg&e=2096370805&scheme=https
+https://bl.rutube.ru/livestream/d751dcb6c61658ec76461bc166d6e529/index.m3u8?s=Lkip8OboCPp8WaG8zch_JQ&e=2096417164&scheme=https
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/rbk.webp",РБК
 https://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/otr.webp",ОТР
@@ -682,9 +692,7 @@ okru:5880800026112
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/tvc.webp",ТВЦ
 okru:11431932468811
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/zvezda.webp",Звезда
-https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
-#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/zvezda.webp",Звезда
-https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
+okru:17531062591021
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/zvezda-plus.webp",Звезда Плюс
 okru:15876175961645
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/ren-tv.webp",РЕН ТВ
@@ -692,15 +700,15 @@ vitrina:https://player.mediavitrina.ru/rentv_v2/rentv/smotret_tv_web/player.html
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/sts.webp",СТС
 vitrina:https://player.mediavitrina.ru/ctc_v2/ctc_ext/smotret_tv_web/player.html
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/sts-love.webp",СТС Love
-https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=KOuMFs3NVykePkOnVR6bLA&e=2096370805&scheme=https
+okru:17175646969431
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/domashniy.webp",Домашний
 okru:13462621396600
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/che.webp",Че!
-https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=-rWvdwEB_mCM62101gx8vA&e=2096370806&scheme=https
+okru:17175594737239
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/5-kanal.webp",Пятый канал
 vitrina:https://player.mediavitrina.ru/5tv_v2/5tv/smotret_tv_web/player.html
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/kultura.webp",Культура
-https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=JfhvG2hhmhV9h70youzp7A&e=2096370806&scheme=https
+okru:17901656219231
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/moskva-doverie.webp",Москва Доверие
 okru:15472694664875
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/mir.webp",МИР
@@ -712,7 +720,7 @@ okru:14169819913803
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/360.webp",Телеканал 360
 https://balancer.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/1080.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/rossiya24.webp",Россия 24
-https://bl.rutube.ru/livestream/ad6ba2e9e587406b29978b861b7b7dd1/index.m3u8?s=kgd20M6L3aaV8mTanLAaVg&e=2096370807&scheme=https
+https://bl.rutube.ru/livestream/ad6ba2e9e587406b29978b861b7b7dd1/index.m3u8?s=5L_QZDVomXNs0vVk4nE1tg&e=2096417165&scheme=https
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/lentv24.webp",ЛенТВ24
 okru:1436608962297
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/sankt-peterburg.webp",Санкт-Петербург
@@ -720,7 +728,7 @@ https://streamsrv2.tvspb.ru/APP/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/teledom.webp",Теледом
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/tayna-tv.webp",Тайна ТВ
-https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=Qf77EaqzVN80X-7B7SF92g&e=2096370807&scheme=https
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=8CBy4Ro5UR1OKBKYgRRtPQ&e=2096417165&scheme=https
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/pervyj-rossijskij-nacionalnyj-kanal.webp",Первый российский национальный канал
 https://serv25.vintera.tv/1pnk/prnk/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/solovev_live.webp",Соловьев Live
@@ -774,7 +782,7 @@ https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-2k_v5
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/ktk.webp",КТК Казахстан
 https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/rutube-tv.webp",RUTUBE TV
-https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=55xzFwl3EH2UDQP6hLStmA&e=2096370809&scheme=https
+https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=RepKJEoc3PW9WKQ0lASw7A&e=2096417166&scheme=https
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/2x2.webp",2x2
 okru:7022731468424
 #EXTINF:-1 group-title="Развлекательные" tvg-logo="https://smotret.tv/images/teo-tv.webp",ТЕО-ТВ
